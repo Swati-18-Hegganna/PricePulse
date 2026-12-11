@@ -68,3 +68,6 @@ The included 1,500 records are **synthetic demonstration data**, not real retail
 - Model price elasticity and demand response.
 - Add date-based validation, product IDs and experiment tracking.
 - Add downloadable PDF/CSV reports and user authentication.
+
+## Live Demo
+https://pricepulse-ghjsjgncti3kxdd8kdtddf.streamlit.app/
